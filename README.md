@@ -73,7 +73,11 @@ pyinstaller --noconfirm WO_Downloader.spec
 python make_installer.py
 # 产物：dist/沃盘下载器_便携版.zip、dist/沃盘下载器_安装版.exe
 ```
-
+## linux部署
+unzip linux.zip && cd dist/linux   # 或解压 wo-downloader_portable.tar.gz
+chmod +x deploy.sh && ./deploy.sh
+# 有 docker -> 自动 docker compose up -d --build
+# 无 docker -> 自动 ./install.sh --user
 - 图标：OIP.ico 已在 spec 中声明为 datas 与 icon，会同时出现在 exe 与 _internal 中。
 - 默认安装/保存路径：D:\沃盘下载器 与 D:\沃盘下载器\下载（可在左侧“浏览…”修改）。
 - 托盘：依赖 pystray，hiddenimports 已在 spec 中配置。
