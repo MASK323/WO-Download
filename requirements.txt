@@ -1,0 +1,7 @@
+# 沃盘下载器 - Python 依赖
+# Python 3.12 建议
+pycryptodome
+pystray
+Pillow
+psutil
+requests
